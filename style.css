@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+.field {
+    width: 100vw;
+    height: 100vh;
+    background: url('https://i.pinimg.com/736x/b2/a5/68/b2a5684df9b169ff8447d3f23c73e54e.jpg') no-repeat center/cover;
+    position: relative;
+}
+
+.ball {
+    width: 150px;
+    height: 100px;
+    position: absolute;
+    transition: transform 0.5s ease-in-out;
+}
